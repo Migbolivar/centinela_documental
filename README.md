@@ -99,5 +99,29 @@ Salida generada:
 - Los PDFs escaneados se procesan por OCR (PNG/PDF rasterizado); la calidad del OCR puede variar, por lo que las reglas se diseñaron para ser tolerantes a ruido de espaciado.
 - El directorio MPPS incluido en el reto se usa como fuente de verdad para validar médico/centro.
 
+## Front End (Opción A) + Deploy en Netlify
+Se incluye un dashboard web estático para visualizar los resultados de la auditoría.
+
+### Archivos
+- `index.html` — interfaz del dashboard
+- `styles.css` — estilos
+- `app.js` — carga y renderiza `outputs/salida.json`
+- `netlify.toml` — configuración de publicación en Netlify
+
+### Ejecutar localmente
+```bash
+python3 -m http.server 8080
+# abrir http://localhost:8080
+```
+
+### Deploy en Netlify
+1. Conectar el repositorio GitHub en Netlify (New site from Git).
+2. Configuración de build:
+   - **Build command:** `echo 'Static site - no build step'`
+   - **Publish directory:** `.`
+3. Deploy. El sitio publicará el dashboard y leerá `outputs/salida.json`.
+
+> Nota: el pipeline Python (OCR + reglas) se ejecuta localmente/CI para generar `salida.json`. El front end en Netlify consume el JSON generado (enfoque estático, rápido y compatible con free tier).
+
 ## Autor
 - Miguel Bolívar — [@Migbolivar](https://github.com/Migbolivar)

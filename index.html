@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Centinela Documental — Auditoría IA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow"></div>
+  <header class="hero">
+    <div class="container hero-inner">
+      <div>
+        <p class="eyebrow">Hackatón 2026 · Reto Individual 2</p>
+        <h1>Centinela <span class="accent">Documental</span></h1>
+        <p class="subtitle">Auditoría de autenticidad y privacidad de expedientes médicos con IA. Detección de anomalías, clasificación de riesgo y anonimización de PII.</p>
+        <div class="hero-meta" id="hero-meta">
+          <span class="pill" id="meta-repo">Repositorio: —</span>
+          <span class="pill" id="meta-commit">Commit: —</span>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="hero-card-label">Estado del sistema</div>
+        <div class="hero-card-status"><span class="dot"></span>Auditoría completada</div>
+        <div class="hero-card-time" id="meta-time">—</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="stats" id="stats">
+      <div class="stat-card">
+        <div class="stat-label">Casos procesados</div>
+        <div class="stat-value" id="stat-total">0</div>
+      </div>
+      <div class="stat-card stat-ok">
+        <div class="stat-label">Bajo riesgo</div>
+        <div class="stat-value" id="stat-low">0</div>
+      </div>
+      <div class="stat-card stat-danger">
+        <div class="stat-label">Alto riesgo</div>
+        <div class="stat-value" id="stat-high">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Anomalías detectadas</div>
+        <div class="stat-value" id="stat-anomalies">0</div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <div>
+          <h2>Resultados por expediente</h2>
+          <p class="panel-sub">Clasificación automática basada en taxonomía oficial y directorio MPPS.</p>
+        </div>
+        <div class="filters">
+          <button class="filter-btn active" data-filter="all">Todos</button>
+          <button class="filter-btn" data-filter="ALTO RIESGO">Alto riesgo</button>
+          <button class="filter-btn" data-filter="BAJO RIESGO">Bajo riesgo</button>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table class="results-table">
+          <thead>
+            <tr>
+              <th>Caso</th>
+              <th>Nivel de riesgo</th>
+              <th>Anomalías</th>
+              <th>Procesado</th>
+              <th>Acción</th>
+            </tr>
+          </thead>
+          <tbody id="results-body">
+            <tr><td colspan="5" class="empty">Cargando resultados...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel detail-panel" id="detail-panel">
+      <div class="panel-header">
+        <div>
+          <h2 id="detail-title">Detalle del caso</h2>
+          <p class="panel-sub" id="detail-sub">Selecciona un caso para ver el texto anonimizado y anomalías.</p>
+        </div>
+        <span class="badge" id="detail-badge">—</span>
+      </div>
+      <div class="detail-grid">
+        <div class="detail-box">
+          <h3>Anomalías detectadas</h3>
+          <ul id="detail-anomalies" class="anomaly-list">
+            <li class="muted">Ninguna seleccionada.</li>
+          </ul>
+        </div>
+        <div class="detail-box detail-box-wide">
+          <h3>Texto anonimizado (PII protegido)</h3>
+          <pre id="detail-text" class="anon-text">Selecciona un caso en la tabla para ver su contenido anonimizado.</pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>Centinela Documental · Reto Individual 2 · Metodología SDD · <a href="https://github.com/Migbolivar/centinela_documental" target="_blank" rel="noopener">GitHub</a></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
