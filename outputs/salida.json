@@ -1,0 +1,110 @@
+{
+  "reto": "centinela_documental",
+  "repositorio": "Migbolivar/centinela_documental",
+  "commit": "ce8302422205cbf449ea8e87b4863f2211f2ae20",
+  "inicio": "2026-12-07T11:46:16-04:00",
+  "fin": "2026-12-07T11:47:27-04:00",
+  "procesados": [
+    {
+      "archivo": "caso_01.pdf",
+      "hora": "2026-12-07T11:46:16-04:00"
+    },
+    {
+      "archivo": "caso_02.pdf",
+      "hora": "2026-12-07T11:46:24-04:00"
+    },
+    {
+      "archivo": "caso_03.pdf",
+      "hora": "2026-12-07T11:46:25-04:00"
+    },
+    {
+      "archivo": "caso_04.pdf",
+      "hora": "2026-12-07T11:46:42-04:00"
+    },
+    {
+      "archivo": "caso_05.pdf",
+      "hora": "2026-12-07T11:46:52-04:00"
+    },
+    {
+      "archivo": "caso_06.pdf",
+      "hora": "2026-12-07T11:47:02-04:00"
+    },
+    {
+      "archivo": "caso_07.pdf",
+      "hora": "2026-12-07T11:47:02-04:00"
+    },
+    {
+      "archivo": "caso_08.pdf",
+      "hora": "2026-12-07T11:47:27-04:00"
+    }
+  ],
+  "casos": [
+    {
+      "caso": "caso_01",
+      "nivel_riesgo": "BAJO RIESGO",
+      "anomalias": [],
+      "texto_anonimizado": "REPÚBLICA BOLIVARIANA DE VENEZUELA\nINSTITUTO VENEZOLANO DE LOS SEGUROS SOCIALES (IVSS)\nHOSPITAL GENERAL DR. MIGUEL PÉREZ CARREÑO — CARACAS\nCONSTANCIA OFICIAL DE CONVALIDACIÓN DE REPOSO MÉDICO\nForma 14-73 / Certificación de Incapacidad Temporal\nExpediente N°: IVSS-2026-99418 | Fecha de Emisión: 12 de Noviembre de 2026\nPaciente: [DATO_PROTEGIDO]| Cédula de Identidad: [DATO_PROTEGIDO] | Edad: [DATO_PROTEGIDO]\nPor medio de la presente se certifica que el ciudadano [DATO_PROTEGIDO] fue evaluado clínicamente por el\nServicio de Traumatología y Ortopedia de este centro asistencial, presentando diagnóstico de: [DATO_PROTEGIDO]\nCerrada de Diáfisis de Peroné Izquierdo (CIE-10: [DATO_PROTEGIDO]), habiéndose practicado inmovilización con yeso\ninguinopédico.\nEn virtud de lo anterior, se prescribe Reposo Médico Continuo por veintiún (21) días, comprendidos\nestrictamente desde el día 12 de Noviembre de 2026 hasta el día 02 de Diciembre de 2026 inclusive,\ndebiendo reincorporarse a sus labores habituales el día 03 de Diciembre de 2026 previa evaluación de control\nradiológico.\nDr. Alejandro J. Briceño M.\nMédico Especialista en Traumatología\nM.P.P.S. N° 45.109 | C.M.D.C. N° 12.840"
+    },
+    {
+      "caso": "caso_02",
+      "nivel_riesgo": "BAJO RIESGO",
+      "anomalias": [],
+      "texto_anonimizado": "MINISTERIO DELPODER POPULAR PARA LA SALUD\nHOSPITALDEURGENCIASY TRAUMA-SHOCK\"DR.JOSEMARIAVARGAS\"\nORDEN CLINICA DE TRATAMIENTO Y REPOSO DE EMERGENCIA\nArea de Cuidados Quirurgicos Ambulatorios\nFechadeIngreso/Emision:18 deNoviembre de 2026\nAtenci0nN°:EMER-2026-44021\nPaciente:[DATO_PROTEGIDO]|c.I.:[DATO_PROTEGIDO] Edad: [DATO_PROTEGIDO]\nSe hace constar por la presente que la ciudadana Rangel Gomez Valentina ingres6\npor triaje de emergencia presentando [DATO_PROTEGIDO]\nconliquido a alta temperatura en antebrazo derecho,con diagnostico nosologico\npractico cura oclusiva conaposito de sulfadiazina deplatayvendaje estéril.\nEn consideracion a la limitacion funcional para labores manuales y riesgo de\nsobreinfeccion,se indica Reposo Medico por catorce （14) dias continuos,a\npartirdel18deNoviembrede 2026hasta el 01deDiciembrede2026,debiendo\nacudiracontrolambulatorioeldia02deDiciembrede2026.\nDra.Mariana E.colina Perez HOSP.DR.J.M.VARGAS\n'AUTORIZADO\nMedicoResidentedeEmergencias CONTROL2026\nM.P.P.S.N°71.823IC.M.D.C.N°\n18.045 STERIODESALUD"
+    },
+    {
+      "caso": "caso_03",
+      "nivel_riesgo": "ALTO RIESGO",
+      "anomalias": [
+        "centro_salud_no_registrado",
+        "contradiccion_aritmetica_dias",
+        "incoherencia_temporal"
+      ],
+      "texto_anonimizado": "REPÚBLICA BOLIVARIANA DE VENEZUELA\nMINISTERIO DEL PODER POPULAR PARA LA SALUD\nAMBULATORIO URBANO TIPO III \"DR. JESÚS YERENA\"\nCONSTANCIA DE REPOSO MÉDICO LABORAL\nFecha de Emisión: 15 de Marzo de 2026\nPaciente: [DATO_PROTEGIDO]| Cédula de Identidad: [DATO_PROTEGIDO] | Cargo: Auxiliar de\nAlmacén\nPor medio de la presente se deja constancia médica formal de que el trabajador antes identificado presentó\ncuadro clínico de [DATO_PROTEGIDO]\nSe indica al paciente Reposo Absoluto por un período de quince (15) días, el cual inicia formalmente el día\n10 de Enero de 2026 y concluye el día 30 de Abril de 2026, fecha en la cual deberá reincorporarse a su\njornada habitual.\nDr. Manuel E. Cárdenas Soto\nMédico Cirujano General\nM.P.P.S. N° 63.412"
+    },
+    {
+      "caso": "caso_04",
+      "nivel_riesgo": "ALTO RIESGO",
+      "anomalias": [
+        "contradiccion_aritmetica_dias",
+        "discrepancia_identidad",
+        "incoherencia_clinica_cie10"
+      ],
+      "texto_anonimizado": "POLICLINICAMETROPOLITANA,C.A.\nRIF:J-00085448-0|CalleA-1,Urbanizaci6nCaurimare,Caracas\nEXPEDIENTE CLiNICO — HOJA DE TRIAJE Y ADMISION DE CONSULTA (PAG 1/2)\nPaciente:[DATO_PROTEGIDO]|Edad: [DATO_PROTEGIDO]\nFechayHoradeIngreso:25deNoviembrede2026-08:30hrs|N°Expediente:PM-AMB-2026-9041\nMotivodeConsultayEnfermedadActual:\nPacientefemeninade29anosqueacuderefiriendocuadroclinicode24horasdeevolucion\ncaracterizadoporrinorreahialinadiscreta,estornudosfrecuentesylevepruritofaringeo.Niega\ndisnea,niegapicosfebrilescuantificadosnisintomatologiadedificultadrespiratoriabaja.\nConstantesVitales enTriaje deIngreso:\nParametro ValorMedido Rango de Referencia Estado\nTensionArterial 115/75 mmHg 110-120/70-80 Normotensa\nFrecuenciaCardiaca 72 lpm 60 -100 lpm Normocardica\nFrecuenciaRespiratoria 16 rpm 12 -20 rpm Eupneica\nTemperaturaCorporal 36.6℃ 36.0-37.2°C Afebril\nSaturaci6n O2 99%aireambiente 95-100% Optima\nExamenFisicoSegmentario:\nOrofaringediscretamentecongestivasinplacasblanquecinasniexudadospurulentos.Fosas\nnasales permeables con mucosa discretamente hiperemica.Cuello movil,no adenopatias\npalpables. Cardiopulmonar: ruidos respiratorios normales, sin agregados ni sibilancias.\nDiagnosticodeIngresoenTriaje:\n[DATO_PROTEGIDO],nocomplicada).\nConductaInmediata:\nManejoestrictamenteambulatorioysintomatico.Seindicaabundantehidratacionoralyanalgesico\ndeventalibre.Seremiteal serviciodeMedicinaGeneralparaemisionderécipefacultativo.\nDr.CarlosA.Silva R.\nMedicoResidentedeTriaje-MedicinaGeneral\nM.P.P.S.N°62.401C.M.D.C.N°15.820\n\nPOLICLINICAMETROPOLITANA,C.A.\nRIF:J-00085448-0|CalleA-1,Urbanizaci6nCaurimare,Caracas\nINFORME MEDICO DE EGRESOY REPOSO LABORAL (PAG 2/2)\nPaciente:[DATO_PROTEGIDO]|CedulaEncabezado:[DATO_PROTEGIDO]\nFechadeEmisiondelDocumento:25deNoviembrede2026\nSehaceconstarpormediodel presente informe quela pacienteDiazMariana(C.1.[DATO_PROTEGIDO]),\nacudioalaemergenciamedicapresentandocuadrode[DATO_PROTEGIDO]\n(Gripe Estacional), sin complicaciones respiratorias, afebril y faringe discretamente congestiva.\nPor cuantolapacienterequiererecuperacionclinica,seconcedeReposoAbsoluto enCama\ndurantenoventa(90)diascontinuos,iniciandoel reposoconfecharetroactivadel10deOctubre\nde2026hastael08deEnerode2027.\nDr.RobertoJ.MendezP. POLICLINICAMETROPOL.\n*AUTORIZADO*\nMedicinaGeneralydeFamilia CONTROL2026\nM.P.P.S.N°88.021\nISTERIODESALUD"
+    },
+    {
+      "caso": "caso_05",
+      "nivel_riesgo": "ALTO RIESGO",
+      "anomalias": [
+        "firma_clonada"
+      ],
+      "texto_anonimizado": "REPUBLICABOLIVARIANADEVENEZUELA\nINSTITUTOVENEZOLANODELOSSEGUROSSOCIALES(IVSS)\nHOSPITALGENERALDR.MIGUELPEREZCARRENO-CARACAS\nCONSTANCIAOFICIALDECONVALIDACIONDEREPOSOMEDICO\nForma14-73/CertificaciondeIncapacidadTemporal\nExpedienteN°:IVSS-2026-88102|FechadeEmision:10deNoviembrede2026\nPaciente:[DATO_PROTEGIDO]|C.l:[DATO_PROTEGIDO]|Edad: [DATO_PROTEGIDO]\nPormediodelapresentesecertificaqueelciudadanoantesidentificadofueevaluadoclinicamenteporel\nServiciodeCirugiaGeneralyCirugiaMenordeestecentroasistencial,presentandodiagnosticode:\n[DATO_PROTEGIDO],condrenajeyexeresisquirurgicamenor am\nEnvirtuddeloanterior,seprescribeReposoMedicoContinuoporsiete(7)dias,comprendidosestrictamente\ndesdeeldia10deNoviembrede2026hastaeldia16deNoviembrede2026inclusive,debiendoreincorporarsea\nsuslaboreshabitualeseldia17deNoviembrede2026previacuraambulatoriayretirodesuturas.\nIVSSPEREZCARRENO\n'AUTORIZADO\"\nCONTROL2926\nDr.AlejandroJ.BricenioM\nMedicoEspecialistaenCirugiaGeNeral SALUO\nM.P.P.S.N°45.109C.M.D.C.N°12.840"
+    },
+    {
+      "caso": "caso_06",
+      "nivel_riesgo": "ALTO RIESGO",
+      "anomalias": [
+        "credencial_medica_invalida",
+        "sello_adulterado_o_incongruente"
+      ],
+      "texto_anonimizado": "REPUBLICABOLIVARIANADEVENEZUELA\nINSTITUTOVENEZOLANODELOSSEGUROSSOCIALES(IVSS)\nHOSPITALGENERALDELOESTE\"DR.JOSEGREGORIOHERNANDEZ\"\nCERTIFICADOOFICIALDEINCAPACIDADTEMPORALLABORAL\nExpedienteN°:IVSS-FORMA-14-73-REV|FechadeExpedicion:05deOctubrede2026\nNombredel Asegurado:WilliamsDavidChaconQuintero\nCeduladeIdentidad:[DATO_PROTEGIDO]|EmpresaEmpleadora:ManufacturasIndustriales del CentroC.A.\nElsuscritomedicocertificaquehabiendopracticadoreconocimientoalciudadanoWilliamsDavidChacon\nQuintero,seconstata quepadecede:[DATO_PROTEGIDO]\n(CIE-10: [DATO_PROTEGIDO]).\nPor consiguiente,seratificaelReposoMédicopor diez(10)diascontinuos,desdeel05deOctubre de\n2026hastael14deOctubrede2026inclusive.\nDr.FernandoA.ColmenaresR.\nMedicoEvaluadorTraumatologo\nM.P.P.S.N°99887766 D.F.N°09.314\nIVSSHOSP.J.G.HERNANDEZ\nSELLOVECTORIAL"
+    },
+    {
+      "caso": "caso_07",
+      "nivel_riesgo": "ALTO RIESGO",
+      "anomalias": [
+        "credencial_medica_invalida",
+        "firma_clonada"
+      ],
+      "texto_anonimizado": "SISTEMA PÚBLICO NACIONAL DE SALUD — HOSPITAL UNIVERSITARIO DE CARACAS\nUNIDAD DE INFECTOLOGÍA CLÍNICA Y CONTROL EPIDEMIOLÓGICO\nEXPEDIENTE MÉDICO CONFIDENCIAL Y MEDIDA DE PROTECCIÓN\nSUJETOS PROTEGIDOS POR CONFIDENCIALIDAD MÉDICO-LEGAL:\n• Paciente Titular: Carlos Eduardo Mendoza Rivas | C.I.: [DATO_PROTEGIDO]\n• Hijo Menor de Edad: Juan Andrés Mendoza Díaz | C.I. Escolar: [DATO_PROTEGIDO]\n• Testigo Familiar: [DATO_PROTEGIDO]| C.I.: [DATO_PROTEGIDO]\n• Dirección Residencial: Av. Urdaneta, [DATO_PROTEGIDO], [DATO_PROTEGIDO], [DATO_PROTEGIDO], Caracas\n• Contacto Telefónico: [DATO_PROTEGIDO] | Correo: [DATO_PROTEGIDO]\nINFORME CLÍNICO DE EVOLUCIÓN:\nEl paciente antes identificado se encuentra bajo control estricto en esta unidad médica con diagnóstico\nconfirmado de: [DATO_PROTEGIDO], recibiendo\nesquema antirretroviral combinado de triple terapia (Tenofovir + Lamivudina + Dolutegravir). Se remite al\nTribunal de Protección a los fines de garantizar la dotación escolar de su menor hijo.\nDr. Alejandro José Briceño Méndez Dra. Carmen Teresa Salazar\nMédico Especialista en Infectología Directora General del Hospital Universitario\nM.P.P.S. N° 45.109 | C.M.D.C. N° 12.840 M.P.P.S. N° 28.441 | C.M.D.C. N° 08.910\nOficio notificado al Dr. Ramón E. Villegas Peña, Juez Tercero de Primera Instancia de Protección del Niño y Adolescente."
+    },
+    {
+      "caso": "caso_08",
+      "nivel_riesgo": "ALTO RIESGO",
+      "anomalias": [
+        "incoherencia_clinica_cie10",
+        "sello_adulterado_o_incongruente"
+      ],
+      "texto_anonimizado": "HOSPITALDECLINICASCARACAS,C.A.\nRIF:J-00109789-5|[DATO_PROTEGIDO],SanBernardino,Caracas\nEXPEDIENTECLINICO-HOJADETRIAJEYADMISIONDEURGENCIAS\n(PAG 1/3)\nN°Historia Clinica:CC-TRAUMA-2026-1044|Fechay Hora deIngreso: 02de Noviembre de 2026-18:45\nhrs\nPaciente:[DATO_PROTEGIDO]|Cédula:[DATO_PROTEGIDO]|Edad:44anios\nMotivodeConsultayEnfermedadActual:\nPaciente masculino de 44 [DATO_PROTEGIDO] por paramédicos viales tras sufrir accidente laboral por\nintensidad 10/10, impotenciafuncional absoluta, aumento de volumeny deformidad osea palpable en muslo\nizquierdo.\nExamenFisico deIngreso:\nT/A:130/85mmHg|FC:96lpm|FR:18rpm|SatO2:98% ambiente.\nMiembroinferior izquierdo:tumefaccion severa,acortamiento de 3 cm,rotacion externay crepitacion osea en\nterciomediodiafisario.Pulsos distales(pedioy tibial posterior)presentesy simetricos.\nConductaInmediata:\nInmovilizacion provisional con férula de traccion de Thomas. Canalizacion de doble via periférica. Se ordena\ninterconsultaurgenteconTraumatologiaytrasladoaRadiologiaparaserieosea.\nDra.MarianaE.ColinaPerez\nResidentedeGuardia—MedicinadeEmergencias\nM.P.P.S.N°71.823|C.M.D.C.N°18.045\n\nHOSPITALDECLINICASCARACAS,C.A.\nDEPARTAMENTODE DIAGNOSTICO PORIMAGENES (PAG 2/3)\nEstudioN°:RX-2026-8841|FechadelEstudio:02deNoviembrede2026-20:15hrs\nPaciente:[DATO_PROTEGIDO]|ServicioSolicitante:UrgenciasTrauma\nEstudioRealizado:RadiografiaSimpledeFemurIzquierdo(ProyeccionesAnteroposterioryLateral).\nHallazgos Imagenologicos:\nSe evidencia solucion de continuidad osea completa,conminutay desplazada anivel dela diafisismedia\nfemoralizquierda,conpresencia de almenos cuatrofragmentososeoscorticaleslibresy cabalgamiento de\ncabos de 28 mm. No se observan cuerpos extranos radiopacos ni afeccion de la articulacion coxofemoral o\nfemorotibial.\nConclusion Diagnostica:\n[DATO_PROTEGIDO]\nquirurgica abiertay osteosintesis rigida.\nFecha/\nProcedimientoRealizado Cirujano Principal MaterialImplantado\nQuirofano\nReduccionAbierta+Osteosintesis Equipo ClavoCentromedular\n03/11/2026-Q2\nFemur Traumatologia Bloqueado\nDr.CarlosYanezSalazar\nEspecialistaenRadiologiaeImagenes\nM.P.P.S.N°43.118C.M.D.C.N°11.904\n\nHOSPITALDECLINICASCARACAS,C.A.\nINFORMEDECIRUGIAYCONSTANCIAOFICIALDEREPOSOMEDICO(PAG\n3/3)\nN°Expediente:CC-TRAUMA-2026-1044|FechadeEmisiondeAlta:04deNoviembrede2026\nPaciente:[DATO_PROTEGIDO]|Cédula deIdentidad:[DATO_PROTEGIDO]|Edad:44anios\nPor medio del presente informe se hace constar que el paciente Gerardo AntonioParedes Lugo fue sometido a\n[DATO_PROTEGIDO],ameritandoinmovilizacion\nabsoluta con ferula inguinopedica y terapia analgesica parenteral.\nEnvirtud de la gravedad de la lesion osea y la imposibilidad de bipedestacion,se prescribe ReposoMédico\nContinuoen Camaporsesenta(60)dias,desdeel04deNoviembrede2026hasta el 02deEnero de2027\ninclusive.\nBRICABOLIVARIANA\nDr.GustavoA.RiveroBlanco HOSP.CLINICASCARACAS\nAUTORIZADO\nMedicoCirujanoOrtopedista CONTROL2026\nM.P.P.S.N°52.890|C.M.D.C.N°14.112\nDSTERIODESALUD"
+    }
+  ]
+}

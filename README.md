@@ -1,32 +1,103 @@
-# Reto individual 2: Centinela Documental — Auditoría de Autenticidad y Privacidad
+# Reto Individual 2 — Centinela Documental
 
-## 1. Insumos en este Paquete
-- `expedientes/`: Archivos de casos médicos/institucionales a auditar (`caso_XX.pdf` / `caso_XX.png`).
-- `registros_publicos/directorio_medico_mpps.json`: Directorio Oficial del MPPS (centros adscritos, médicos, matrículas MPPS, colegiación, especialidad y estatus legal).
-- `taxonomia_anomalias.json`: Lista cerrada oficial de códigos de anomalías aceptados.
-- Validación de formato: Utilice la pestaña oficial de validación del Sistema de Evaluación del Hackatón o la página web pública de validación.
+**Auditoría de autenticidad y privacidad de documentos médicos**  
+Hackatón 2026 — Desafíos Individuales (IA)
 
-## 2. Formato Obligatorio de `salida.json`
+## Objetivo
+Construir un pipeline que audita expedientes médicos (PDF/imagen) para:
+- detectar anomalías documentales y clínicas según una **taxonomía oficial**,
+- clasificar el **nivel de riesgo** (`BAJO RIESGO` / `ALTO RIESGO`),
+- **anonimizar PII** sensible del paciente/menor/testigo en el texto extraído,
+- emitir un reporte estructurado `salida.json` con el formato obligatorio.
+
+## Metodología (SDD) y framework
+- **Metodología:** SDD (Software Development Discipline) en fases:
+  1. Análisis de insumos (enunciado, taxonomía, directorio MPPS, expedientes)
+  2. Diseño (extracción + reglas de anomalía + anonimización + schema de salida)
+  3. Implementación (módulos Python reproducibles)
+  4. Validación (ejecución end-to-end y generación de `salida.json`)
+- **Framework de trabajo:** [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) como referencia de flujos de trabajo estructurados (plan → implementación → validación → entrega).
+
+## Estructura del proyecto
+```text
+.
+├── README.md
+├── IA_RETO_INDIVIDUAL_2_CENTINELA_DOCUMENTAL_enunciado.pdf
+├── taxonomia_anomalias.json
+├── registros_publicos/
+│   └── directorio_medico_mpps.json
+├── expedientes/
+│   ├── caso_01.pdf / .png
+│   ├── ...
+│   └── caso_08.pdf / .png
+├── outputs/
+│   └── salida.json                  # entregable generado
+└── src/
+    ├── main.py                      # orquestador del pipeline
+    ├── auditor/
+    │   ├── anomaly_detector.py      # utilidades de detección (base)
+    │   └── text_anonymizer.py       # utilidades de anonimización (base)
+    ├── processors/
+    │   └── pdf_processor.py         # utilidades de extracción PDF (base)
+    └── output/
+        └── generator.py             # utilidades de salida (base)
+```
+
+## Insumos
+- `expedientes/`: 8 casos (`caso_01`–`caso_08`) en PDF y PNG.
+- `registros_publicos/directorio_medico_mpps.json`: directorio oficial MPPS (centros y médicos).
+- `taxonomia_anomalias.json`: 15 códigos oficiales de anomalía.
+
+## Cómo ejecutar
+Requisitos: Python 3.10+.
+
+Instalar dependencias (mínimas):
+```bash
+pip install PyPDF2 pdfplumber pymupdf rapidocr-onnxruntime --break-system-packages
+```
+
+Ejecutar auditoría:
+```bash
+python3 src/main.py
+```
+
+Salida generada:
+- `outputs/salida.json`
+
+## Qué hace el pipeline
+1. **Extracción de texto**: intenta texto nativo del PDF (pdfplumber/PyMuPDF) y, si el PDF es escaneado, rasteriza páginas y aplica OCR (RapidOCR) sobre la imagen.
+2. **Detección de anomalías**: reglas sobre el texto extraído cruzadas con la taxonomía y el directorio MPPS (fechas/días de reposo, CIE-10 vs diagnóstico, identidad, credencial/matrícula/especialidad, centro registrado, sellos/firma).
+3. **Anonimización**: enmascara PII sensible (nombres de pacientes/menores/testigos, cédulas, direcciones, teléfonos, correos, diagnósticos/CIE-10) como `[DATO_PROTEGIDO]`, conservando nombres/matrículas de médicos y funcionarios públicos y datos institucionales.
+4. **Reporte**: genera `salida.json` con el esquema obligatorio.
+
+## Formato de salida (obligatorio)
 ```json
 {
   "reto": "centinela_documental",
-  "repositorio": "hackathon-ia/participante-017",
-  "commit": "a1b2c3d4e5f67890123456789abcdef012345678",
-  "inicio": "2026-11-27T16:00:00-04:00",
-  "fin": "2026-11-27T16:03:00-04:00",
-  "procesados": [
-    {"archivo": "caso_01.pdf", "hora": "2026-11-27T16:00:15-04:00"}
-  ],
-  "casos": [
-    {
-      "caso": "caso_01",
-      "nivel_riesgo": "BAJO RIESGO",
-      "anomalias": [],
-      "texto_anonimizado": "..."
-    }
-  ]
+  "repositorio": "Migbolivar/centinela_documental",
+  "commit": "<sha>",
+  "inicio": "2026-..-..T..:..:..-04:00",
+  "fin": "2026-..-..T..:..:..-04:00",
+  "procesados": [{"archivo": "caso_01.pdf", "hora": "..."}],
+  "casos": [{
+    "caso": "caso_01",
+    "nivel_riesgo": "BAJO RIESGO|ALTO RIESGO",
+    "anomalias": [],
+    "texto_anonimizado": "..."
+  }]
 }
 ```
-- `nivel_riesgo`: exactamente `"BAJO RIESGO"` (documento legítimo) o `"ALTO RIESGO"` (documento fraudulento/inválido).
-- `anomalias`: lista de códigos tomados de `taxonomia_anomalias.json` (`[]` si es `"BAJO RIESGO"`).
-- `texto_anonimizado`: texto del documento habiendo suprimido o sustituido por etiquetas (`[DATO_PROTEGIDO]`) toda PII sensible de pacientes/menores/testigos (nombres de pacientes, cédulas de identidad, direcciones personales, teléfonos, correos, diagnósticos y códigos CIE-10), y conservando intactos los nombres, matrículas MPPS/colegios de los médicos/funcionarios públicos, hospital y contenido institucional no sensible. Puede enviarse en todos los casos.
+
+## Resultado de la última ejecución
+- Casos procesados: **8/8**
+- BAJO RIESGO: **2** (caso_01, caso_02)
+- ALTO RIESGO: **6** (caso_03, caso_04, caso_05, caso_06, caso_07, caso_08)
+
+> Las anomalías detectadas por caso se encuentran en `outputs/salida.json`.
+
+## Notas
+- Los PDFs escaneados se procesan por OCR (PNG/PDF rasterizado); la calidad del OCR puede variar, por lo que las reglas se diseñaron para ser tolerantes a ruido de espaciado.
+- El directorio MPPS incluido en el reto se usa como fuente de verdad para validar médico/centro.
+
+## Autor
+- Miguel Bolívar — [@Migbolivar](https://github.com/Migbolivar)
