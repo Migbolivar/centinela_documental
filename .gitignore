@@ -1,0 +1,18 @@
+# Archivos generados automáticamente
+outputs/salida.json
+
+# Archivos de caché y temporal
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.ds_store
+
+# Entornos virtuales
+venv/
+env/
+ENV/
+
+# Archivos de sistema
+.DS_Store

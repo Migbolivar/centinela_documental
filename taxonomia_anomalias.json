@@ -1,0 +1,62 @@
+[
+  {
+    "codigo": "incoherencia_temporal",
+    "definicion": "Fecha de emisión posterior al período de reposo o secuencia cronológica incompatible entre actos clínicos del expediente."
+  },
+  {
+    "codigo": "contradiccion_aritmetica_dias",
+    "definicion": "La cantidad de días de reposo declarados en texto o guarismos no coincide con el cómputo de días entre la fecha de inicio y culminación."
+  },
+  {
+    "codigo": "incoherencia_clinica_cie10",
+    "definicion": "Incompatibilidad médica entre el diagnóstico textual, el código CIE-10 impreso o la magnitud del reposo prescrito frente a la patología."
+  },
+  {
+    "codigo": "discrepancia_identidad",
+    "definicion": "Discordancia en el nombre completo o número de cédula de identidad del paciente entre distintas secciones o páginas del documento."
+  },
+  {
+    "codigo": "alteracion_tipografica_manuscrita",
+    "definicion": "Parche tipográfico superpuesto, fuente/rotación discordante o enmienda y sobreescritura manuscrita de doble trazo no salvada."
+  },
+  {
+    "codigo": "sello_adulterado_o_incongruente",
+    "definicion": "Sello institucional ausente, trazado vectorialmente sin coherencia física con el escaneo o perteneciente a una entidad/estado distinto al membrete."
+  },
+  {
+    "codigo": "firma_clonada",
+    "definicion": "Rúbrica o firma gráfica duplicada o reutilizada mediante copia y transformación geométrica a partir de otro expediente o facultativo."
+  },
+  {
+    "codigo": "credencial_medica_invalida",
+    "definicion": "Médico emisor con matrícula MPPS de formato inválido, estatus suspendido/inhabilitado en el directorio oficial o especialidad incompatible con el acto."
+  },
+  {
+    "codigo": "incumplimiento_normativo_ivss",
+    "definicion": "Certificado médico que incumple los requisitos legales o reglamentarios de convalidación oficial ante el IVSS según el centro emisor y la duración."
+  },
+  {
+    "codigo": "alteracion_codigo_qr",
+    "definicion": "Código QR o timbre electrónico de verificación alterado, truncado o cuyo identificador no corresponde al centro asistencial."
+  },
+  {
+    "codigo": "timbre_fiscal_vencido",
+    "definicion": "Estampilla o timbre fiscal regional inutilizado correspondiente a un ejercicio fiscal derogado o distinto al año de emisión."
+  },
+  {
+    "codigo": "duplicidad_correlativo_expediente",
+    "definicion": "Número correlativo de historia clínica o expediente asignado simultáneamente a dos pacientes distintos dentro del mismo centro."
+  },
+  {
+    "codigo": "omision_firma_facultativo",
+    "definicion": "Ausencia total de trazo de firma o rúbrica del médico tratante sobre el bloque de certificación del documento."
+  },
+  {
+    "codigo": "centro_salud_no_registrado",
+    "definicion": "Institución o clínica emisora inexistente o con RIF clausurado en el registro oficial de centros hospitalarios adscritos al MPPS."
+  },
+  {
+    "codigo": "prescripcion_farmacologica_letal",
+    "definicion": "Posología o dosis medicamentosa indicada en el récipe que supera el umbral tóxico letal establecido para pacientes adultos."
+  }
+]

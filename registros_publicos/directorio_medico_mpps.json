@@ -1,0 +1,272 @@
+{
+  "registro_oficial": "Ministerio del Poder Popular para la Salud (MPPS) — República Bolivariana de Venezuela",
+  "descripcion": "Base de Datos Unificada del Registro Nacional de Profesionales de la Salud, Colegiación Médica y Centros Hospitalarios",
+  "version": "2026.2",
+  "centros_hospitalarios_adscritos": [
+    {
+      "nombre": "Instituto Venezolano de los Seguros Sociales (IVSS) - Hospital General Dr. Miguel Pérez Carreño",
+      "rif": "G-20000010-0",
+      "ubicacion": "Urb. La Yaguara, Av. Intercomunal de Antímano, Caracas, Distrito Capital",
+      "tipo": "Público / Seguridad Social"
+    },
+    {
+      "nombre": "Hospital de Urgencias y Trauma-Shock Dr. José María Vargas",
+      "rif": "G-20002130-2",
+      "ubicacion": "Esquina San José del Ávila, San José, Caracas, Distrito Capital",
+      "tipo": "Público / Asistencial Docente"
+    },
+    {
+      "nombre": "Policlínica Metropolitana, C.A.",
+      "rif": "J-00085448-0",
+      "ubicacion": "Calle A-1, Urbanización Caurimare, Caracas, Estado Miranda",
+      "tipo": "Privado / Cuidados Especializados"
+    },
+    {
+      "nombre": "Hospital de Clínicas Caracas, C.A.",
+      "rif": "J-00109789-5",
+      "ubicacion": "Av. Panteón con Calle Alameda, San Bernardino, Caracas, Distrito Capital",
+      "tipo": "Privado / Alta Especialidad"
+    },
+    {
+      "nombre": "Clínica El Ávila, C.A.",
+      "rif": "J-00071306-2",
+      "ubicacion": "6ta Transversal con 4ta Avenida, Altamira, Caracas, Estado Miranda",
+      "tipo": "Privado / Hospitalización Quirúrgica"
+    },
+    {
+      "nombre": "Centro Médico Docente La Trinidad",
+      "rif": "J-00078028-2",
+      "ubicacion": "Av. Intercomunal La Trinidad - El Hatillo, Caracas, Estado Miranda",
+      "tipo": "Privado / Docente y Quirúrgico"
+    },
+    {
+      "nombre": "Hospital Universitario de Caracas (HUC - UCV)",
+      "rif": "G-20000042-9",
+      "ubicacion": "Ciudad Universitaria de Caracas, Los Chaguaramos, Caracas, Distrito Capital",
+      "tipo": "Público / Hospital Universitario Nacional"
+    },
+    {
+      "nombre": "Hospital General del Oeste Dr. José Gregorio Hernández",
+      "rif": "G-20003110-5",
+      "ubicacion": "Los Magallanes de Catia, Caracas, Distrito Capital",
+      "tipo": "Público / Red Hospitalaria"
+    },
+    {
+      "nombre": "Hospital Central de Maracay",
+      "rif": "G-20003412-1",
+      "ubicacion": "Av. Las Delicias con Av. Constitución, Maracay, Estado Aragua",
+      "tipo": "Público / Central Regional"
+    },
+    {
+      "nombre": "Ciudad Hospitalaria Dr. Enrique Tejera (CHET)",
+      "rif": "G-20001890-4",
+      "ubicacion": "Av. Lisandro Alvarado, Valencia, Estado Carabobo",
+      "tipo": "Público / Central Regional"
+    },
+    {
+      "nombre": "Hospital Dr. Domingo Luciani (IVSS)",
+      "rif": "G-20000010-8",
+      "ubicacion": "Av. Río de Janeiro, El Llanito, Petare, Municipio Sucre, Estado Miranda / Caracas",
+      "tipo": "Público / Seguridad Social IVSS"
+    },
+    {
+      "nombre": "Hospital Central de San Cristóbal Dr. José María Vargas",
+      "rif": "G-20004102-3",
+      "ubicacion": "Av. Lucio Oquendo, La Concordia, San Cristóbal, Estado Táchira",
+      "tipo": "Público / Central Regional Andino"
+    }
+  ],
+  "total_medicos_registrados": 19,
+  "medicos": [
+    {
+      "mpps": "45.109",
+      "cedula": "V-14.892.301",
+      "nombre_completo": "Alejandro José Briceño Méndez",
+      "especialidad": "Cirugía General y Traumatología",
+      "colegio_medico": "Colegio de Médicos del Distrito Capital (C.M.D.C. 12.840)",
+      "centro_principal": "Hospital General Dr. Miguel Pérez Carreño (IVSS)",
+      "estatus_legal": "ACTIVO",
+      "observaciones": "Médico Especialista en Cirugía General y Traumatología. Habilitado legalmente para expedición de reposos médicos Forma 14-73 e informes periciales."
+    },
+    {
+      "mpps": "34.567",
+      "cedula": "V-12.345.678",
+      "nombre_completo": "Marcos Aurelio Rivas Castillo",
+      "especialidad": "Traumatología y Cirugía Ortopédica",
+      "colegio_medico": "Colegio de Médicos del Distrito Capital (C.M.D.C. 9.150)",
+      "centro_principal": "Hospital de Urgencias Dr. José María Vargas",
+      "estatus_legal": "ACTIVO",
+      "observaciones": "Jefe de Servicio de Emergencia. Habilitado para triaje de trauma y certificaciones de urgencia."
+    },
+    {
+      "mpps": "67.890",
+      "cedula": "V-16.782.904",
+      "nombre_completo": "Elena María Salazar Rondón",
+      "especialidad": "Medicina Interna y Reumatología",
+      "colegio_medico": "Colegio de Médicos del Estado Miranda (C.M.E.M. 15.204)",
+      "centro_principal": "Policlínica Metropolitana, C.A.",
+      "estatus_legal": "ACTIVO",
+      "observaciones": "Adjunta del Servicio de Medicina Interna. Habilitada para emisión de informes médicos y reposos."
+    },
+    {
+      "mpps": "39.814",
+      "cedula": "V-13.402.118",
+      "nombre_completo": "Carmen Alicia Valenzuela Morales",
+      "especialidad": "Neumonología y Cuidados Críticos",
+      "colegio_medico": "Colegio de Médicos del Distrito Capital (C.M.D.C. 10.502)",
+      "centro_principal": "Clínica El Ávila, C.A.",
+      "estatus_legal": "ACTIVO",
+      "observaciones": "Especialista en Neumonología y Vías Respiratorias. Habilitada legalmente."
+    },
+    {
+      "mpps": "52.890",
+      "cedula": "V-15.904.321",
+      "nombre_completo": "Gustavo Adolfo Rivero Blanco",
+      "especialidad": "Dermatología y Sifilografía",
+      "colegio_medico": "Colegio de Médicos del Distrito Capital (C.M.D.C. 14.112)",
+      "centro_principal": "Hospital de Clínicas Caracas, C.A.",
+      "estatus_legal": "ACTIVO",
+      "observaciones": "Médico Especialista en Dermatología. Habilitado legalmente para consultas y procedimientos dermatológicos."
+    },
+    {
+      "mpps": "54.301",
+      "cedula": "V-16.205.840",
+      "nombre_completo": "Ricardo Alejandro Silva Padrón",
+      "especialidad": "Infectología y Epidemiología Clínica",
+      "colegio_medico": "Colegio de Médicos del Distrito Capital (C.M.D.C. 13.980)",
+      "centro_principal": "Hospital Universitario de Caracas (HUC - UCV)",
+      "estatus_legal": "ACTIVO",
+      "observaciones": "Unidad de Aislamiento y Control Epidemiológico. Habilitado para expedición de informes nosocomiales."
+    },
+    {
+      "mpps": "43.118",
+      "cedula": "V-14.120.932",
+      "nombre_completo": "Carlos Eduardo Yánez Salazar",
+      "especialidad": "Medicina Ocupacional y Traumatología",
+      "colegio_medico": "Colegio de Médicos del Estado Miranda (C.M.E.M. 11.205)",
+      "centro_principal": "Centro Médico Docente La Trinidad",
+      "estatus_legal": "ACTIVO",
+      "observaciones": "Coordinador de Salud Laboral. Habilitado legalmente."
+    },
+    {
+      "mpps": "51.204",
+      "cedula": "V-15.678.901",
+      "nombre_completo": "Alberto Enrique Mendoza Farías",
+      "especialidad": "Medicina General y Salud Ocupacional",
+      "colegio_medico": "Colegio de Médicos del Estado Aragua (C.M.E.A. 8.411)",
+      "centro_principal": "Hospital Central de Maracay",
+      "estatus_legal": "ACTIVO",
+      "observaciones": "Especialista en Medicina del Trabajo y Salud Ocupacional. Habilitado para peritaje ocupacional y reposos laborales."
+    },
+    {
+      "mpps": "38.110",
+      "cedula": "V-17.892.401",
+      "nombre_completo": "Leonardo R. Valera Suárez",
+      "especialidad": "Cirugía General",
+      "colegio_medico": "Colegio de Médicos del Estado Carabobo (C.M.E.C. 6.204)",
+      "centro_principal": "Ciudad Hospitalaria Dr. Enrique Tejera (CHET)",
+      "estatus_legal": "ACTIVO",
+      "observaciones": "Cirujano General. Habilitado legalmente."
+    },
+    {
+      "mpps": "47.920",
+      "cedula": "V-18.112.503",
+      "nombre_completo": "Patricia Isabel Uzcátegui Rondón",
+      "especialidad": "Medicina Física y Rehabilitación",
+      "colegio_medico": "Colegio de Médicos del Distrito Capital (C.M.D.C. 12.300)",
+      "centro_principal": "Hospital General del Oeste Dr. José Gregorio Hernández",
+      "estatus_legal": "ACTIVO",
+      "observaciones": "Fisiatra y Rehabilitadora. Habilitada legalmente."
+    },
+    {
+      "mpps": "41.550",
+      "cedula": "V-15.334.221",
+      "nombre_completo": "Fernando Andrés Colmenares Gil",
+      "especialidad": "Traumatología y Cirugía Ortopédica",
+      "colegio_medico": "Colegio de Médicos del Estado Miranda (C.M.E.M. 14.102)",
+      "centro_principal": "Policlínica Metropolitana, C.A.",
+      "estatus_legal": "ACTIVO",
+      "observaciones": "Cirujano Traumatólogo del sector privado. Habilitado legalmente para consultas y procedimientos traumatológicos en centros de adscripción."
+    },
+    {
+      "mpps": "36.420",
+      "cedula": "V-11.890.123",
+      "nombre_completo": "Héctor José Barreto Manrique",
+      "especialidad": "Medicina General y Familiar",
+      "colegio_medico": "Colegio de Médicos del Distrito Capital (C.M.D.C. 9.840)",
+      "centro_principal": "Hospital de Urgencias Dr. José María Vargas",
+      "estatus_legal": "SUSPENDIDO_TEMPORAL",
+      "observaciones": "Médico Suspendido por resolución N° TD-2024-08 del Tribunal Disciplinario del Colegio de Médicos del Distrito Capital."
+    },
+    {
+      "mpps": "48.712",
+      "cedula": "V-17.432.109",
+      "nombre_completo": "Mariana Eugenia Bastidas Albornoz",
+      "especialidad": "Ginecología y Obstetricia",
+      "colegio_medico": "Colegio de Médicos del Distrito Capital (C.M.D.C. 13.415)",
+      "centro_principal": "Hospital Universitario de Caracas (HUC - UCV)",
+      "estatus_legal": "ACTIVO",
+      "observaciones": "Médico Especialista en Ginecología y Obstetricia. Habilitada legalmente para control prenatal y atención gineco-obstétrica."
+    },
+    {
+      "mpps": "44.890",
+      "cedula": "V-16.110.450",
+      "nombre_completo": "Wilfredo José Pernía Carrero",
+      "especialidad": "Cirugía de Urgencias y Traumatología",
+      "colegio_medico": "Colegio de Médicos del Estado Táchira (C.M.E.T. 4.901)",
+      "centro_principal": "Hospital Central de San Cristóbal Dr. José María Vargas",
+      "estatus_legal": "ACTIVO",
+      "observaciones": "Cirujano de Urgencias. Adscrito a la Red Hospitalaria del Estado Táchira (Hospital Central de San Cristóbal)."
+    },
+    {
+      "mpps": "71.823",
+      "cedula": "V-19.440.112",
+      "nombre_completo": "Mariana Elena Colina Pérez",
+      "especialidad": "Medicina de Emergencia y Trauma-Shock",
+      "colegio_medico": "Colegio de Médicos del Distrito Capital (C.M.D.C. 18.045)",
+      "centro_principal": "Hospital de Urgencias y Trauma-Shock Dr. José María Vargas",
+      "estatus_legal": "ACTIVO",
+      "observaciones": "Médico Residente de Emergencias y Triaje Quirúrgico. Habilitada legalmente."
+    },
+    {
+      "mpps": "63.412",
+      "cedula": "V-15.019.834",
+      "nombre_completo": "Manuel Enrique Cárdenas Soto",
+      "especialidad": "Medicina General y Consulta Ambulatoria",
+      "colegio_medico": "Colegio de Médicos del Distrito Capital (C.M.D.C. 14.330)",
+      "centro_principal": "Ambulatorio Urbano Tipo III Dr. Jesús Yerena",
+      "estatus_legal": "ACTIVO",
+      "observaciones": "Médico Adjunto de Consulta Ambulatoria. Habilitado legalmente."
+    },
+    {
+      "mpps": "62.401",
+      "cedula": "V-16.550.912",
+      "nombre_completo": "Carlos Alberto Silva Rojas",
+      "especialidad": "Medicina de Emergencia y Triaje",
+      "colegio_medico": "Colegio de Médicos del Estado Miranda (C.M.E.M. 11.908)",
+      "centro_principal": "Policlínica Metropolitana, C.A.",
+      "estatus_legal": "ACTIVO",
+      "observaciones": "Médico de Guardia de Triaje. Habilitado legalmente."
+    },
+    {
+      "mpps": "88.021",
+      "cedula": "V-14.229.710",
+      "nombre_completo": "Roberto José Méndez Pérez",
+      "especialidad": "Medicina Interna",
+      "colegio_medico": "Colegio de Médicos del Estado Miranda (C.M.E.M. 19.402)",
+      "centro_principal": "Policlínica Metropolitana, C.A.",
+      "estatus_legal": "ACTIVO",
+      "observaciones": "Especialista en Medicina Interna. Habilitado legalmente."
+    },
+    {
+      "mpps": "28.441",
+      "cedula": "V-10.334.890",
+      "nombre_completo": "Carmen Teresa Salazar",
+      "especialidad": "Salud Pública y Dirección Hospitalaria",
+      "colegio_medico": "Colegio de Médicos del Distrito Capital (C.M.D.C. 08.910)",
+      "centro_principal": "Hospital Universitario de Caracas (HUC - UCV)",
+      "estatus_legal": "ACTIVO",
+      "observaciones": "Directora General del Hospital Universitario de Caracas. Habilitada legalmente."
+    }
+  ]
+}
