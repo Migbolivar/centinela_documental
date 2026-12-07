@@ -19,15 +19,24 @@ from pathlib import Path
 PROYECTO = "centinela_documental"
 RUTA_BASE = Path(__file__).parent.parent
 
-# Rutas de datos
-DATA_DIR = RUTA_BASE / "data"
-EXPEDIENTES_DIR = DATA_DIR / "expedientes"
-TAXONOMIA_PATH = DATA_DIR / "taxonomia_anomalias.json"
-DIRECTORIO_MPPS_PATH = DATA_DIR / "registros_publicos" / "directorio_medico_mpps.json"
+# Rutas de datos - ajustadas a la estructura real
+DATA_DIR = RUTA_BASE  # Los archivos están en la raíz del proyecto
+TAXONOMIA_PATH = RUTA_BASE / "taxonomia_anomalias.json"
+DIRECTORIO_MPPS_PATH = RUTA_BASE / "registros_publicos" / "directorio_medico_mpps.json"
+
+# Rutas de expedientes - CORREGIDA (directamente en expedientes/, no doble)
+EXPEDIENTES_DIR = RUTA_BASE / "expedientes"
 
 # Rutas de salida
 OUTPUT_DIR = RUTA_BASE / "outputs"
 SALIDA_JSON_PATH = OUTPUT_DIR / "salida.json"
+
+
+try:
+    import PyPDF2
+    HAS_PYPDF2 = True
+except ImportError:
+    HAS_PYPDF2 = False
 
 
 def cargar_taxonomia():
@@ -37,7 +46,7 @@ def cargar_taxonomia():
 
 
 def cargar_directorio_mpps():
-    """Cargar el directorio oficial de médicos MPPS."""
+    """Cargar el directorio médico MPPS."""
     with open(DIRECTORIO_MPPS_PATH, "r", encoding="utf-8") as f:
         return json.load(f)
 
@@ -45,18 +54,22 @@ def cargar_directorio_mpps():
 def detectar_anomalias(texto, taxonomy):
     """
     Detectar anomalías en el texto basándose en la taxonomía.
+    La taxonomía es una lista de diccionarios: [{"codigo": "...", "definicion": "..."}, ...]
+    
     Retorna lista de códigos de anomalía encontrados.
     """
     anomalias_encontradas = []
     
-    for codigo, definicion in taxonomy.items():
-        # Búsqueda simple por patrones clave en el texto
-        patrones_key = list(definicion.keys()) if isinstance(definicion, dict) else []
-        for patron in patrones_key:
-            if patron.lower() in texto.lower():
-                if codigo not in anomalias_encontradas:
+    # taxonomy es una lista, no un dict
+    for item in taxonomy:
+        if isinstance(item, dict):
+            codigo = item.get("codigo", "")
+            definicion_texto = item.get("definicion", "")
+            
+            # Búsqueda por definición en el texto
+            if definicion_texto and definicion_texto.lower() in texto.lower():
+                if codigo and codigo not in anomalias_encontradas:
                     anomalias_encontradas.append(codigo)
-                break
     
     return sorted(anomalias_encontradas)
 
@@ -78,13 +91,13 @@ def anonimizar_texto(texto):
     patrones_pii = [
         # Nombres completos (dos palabras con mayúscula inicial)
         (r'\b[A-ZáéíóúÁÉÍÓÚ][a-záéíóú]+\s+[A-ZáéíóúÁÉÍÓÚ][a-záéíóú]+\b', '[DATO_PROTEGIDO]'),
-        # Cédulas de identidad (10-11 dígitos)
+        # Cédulas de identidad (8-10 dígitos)
         (r'\b\d{8,10}\b', '[DATO_PROTEGIDO]'),
-        # Teléfonos (11 dígitos venezolanos o patrones similares)
+        # Teléfonos (patrones venezolanos)
         (r'\b\d{4}[\s.-]?\d{3}[\s.-]?\d{4}\b', '[DATO_PROTEGIDO]'),
         # Correos electrónicos
         (r'\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b', '[DATO_PROTEGIDO]', re.IGNORECASE),
-        # Códigos CIE-10 (letras y números, patrón XxxX o Xxxx)
+        # Códigos CIE-10 (letra seguida de dígitos)
         (r'\b[A-Z]{1,3}\d{2,4}\b', '[DATO_PROTEGIDO]'),
     ]
     
@@ -97,36 +110,66 @@ def anonimizar_texto(texto):
     return texto_procesado
 
 
+def extraer_texto_pdf(ruta_pdf):
+    """
+    Extraer texto de un archivo PDF usando PyPDF2.
+    
+    Args:
+        ruta_pdf: Ruta al archivo PDF.
+    
+    Returns:
+        str: Texto extraído del PDF.
+    """
+    texto_completo = ""
+    
+    try:
+        with open(ruta_pdf, 'rb') as archivo_pdf:
+            lector = PyPDF2.PdfReader(archivo_pdf)
+            numero_paginas = len(lector.pages)
+            
+            for pagina in lector.pages:
+                texto_pagina = pagina.extract_text()
+                if texto_pagina:
+                    texto_completo += texto_pagina + "\n"
+    
+    except Exception as e:
+        # Si falla PyPDF2, reportar el error
+        print(f"  - Error extrayendo PDF: {e}")
+        texto_completo = ""
+    
+    return texto_completo
+
+
 def procesar_expediente(caso_num, taxonomy):
     """
     Procesar un expediente médico individual.
     Retorna diccionario con los resultados del caso.
     """
-    caso_pdf = f"expedientes/caso_0{caso_num}.pdf"
-    caso_img = f"expedientes/caso_0{caso_num}.png"
+    caso_pdf = f"caso_0{caso_num}.pdf"
     
-    # Leer el archivo PDF (simulación - en producción usar PyPDF2/pdfrw)
-    pdf_path = EXPEDIENTES_DIR / caso_pdf
-    img_path = EXPEDIENTES_DIR / caso_img
+    # Extraer texto del PDF - ruta corregida
+    ruta_completa = EXPEDIENTES_DIR / caso_pdf
+    print(f"   - Leyendo: {ruta_completa.name}")
     
-    if pdf_path.exists():
-        with open(pdf_path, "rb") as f:
-            contenido = f.read().decode("latin-1", errors="replace")
-    elif img_path.exists():
-        # En producción usar OCR aquí
-        with open(img_path, "rb") as f:
-            contenido = f.read().decode("latin-1", errors="replace")
-    else:
+    if not ruta_completa.exists():
+        print(f"  - Error: Archivo no encontrado")
+        return None
+    
+    # Extraer texto del PDF
+    texto = extraer_texto_pdf(ruta_completa)
+    
+    if not texto.strip():
+        print(f"  - Advertencia: Texto vacío extraído")
         return None
     
     # Detectar anomalías
-    anomalias = detectar_anomalias(contenido, taxonomy)
+    anomalias = detectar_anomalias(texto, taxonomy)
     
     # Determinar nivel de riesgo
     nivel_riesgo = "ALTO RIESGO" if anomalias else "BAJO RIESGO"
     
     # Anonimizar texto
-    texto_anonimizado = anonimizar_texto(contenido)
+    texto_anonimizado = anonimizar_texto(texto)
     
     # Limpiar el texto anonimizado (remover fragmentos vacíos)
     texto_anonimizado = re.sub(r'\s+', ' ', texto_anonimizado).strip()
