@@ -3,6 +3,10 @@
 **Auditoría de autenticidad y privacidad de documentos médicos**  
 Hackatón 2026 — Desafíos Individuales (IA)
 
+## Demo en vivo
+- **Netlify:** https://centinela-documental-migbolivar.netlify.app
+- **Repositorio:** https://github.com/Migbolivar/centinela_documental
+
 ## Objetivo
 Construir un pipeline que audita expedientes médicos (PDF/imagen) para:
 - detectar anomalías documentales y clínicas según una **taxonomía oficial**,
