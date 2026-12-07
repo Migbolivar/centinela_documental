@@ -2,8 +2,8 @@
   publish = "."
   command = "echo 'Static site - no build step'"
 
-[build.environment]
-  NODE_VERSION = "20"
+[build.functions]
+  nodejs20 = "src/functions"
 
 [[headers]]
   for = "/*"
@@ -13,7 +13,6 @@
     Referrer-Policy = "strict-origin-when-cross-origin"
 
 [[headers]]
-  for = "/outputs/*"
+  for = "/.netlify/functions/*"
   [headers.values]
     Access-Control-Allow-Origin = "*"
-    Cache-Control = "public, max-age=60"
