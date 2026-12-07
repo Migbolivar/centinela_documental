@@ -16,3 +16,4 @@ ENV/
 
 # Temporales
 /tmp/
+.netlify/
