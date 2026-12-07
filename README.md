@@ -99,6 +99,12 @@ Salida generada:
 
 > Las anomalías detectadas por caso se encuentran en `outputs/salida.json`.
 
+## Seguridad (revisión aplicada)
+- No se detectaron claves/secretos en el código ni en el historial del repo.
+- Se añadió validación server-side de subida de archivos (`netlify/functions/scan-function.py`): allowlist de extensiones (PDF/PNG/JPG), verificación de magic bytes, límite 10 MB, nombre saneado y rechazo de firmas ejecutables/script.
+- Prueba de regresión: `python3 tests/test_upload_validation.py` (debe pasar 11/11).
+- El frontend escapa contenido (`escapeHtml` / `textContent`) para evitar inyección de HTML.
+
 ## Notas
 - Los PDFs escaneados se procesan por OCR (PNG/PDF rasterizado); la calidad del OCR puede variar, por lo que las reglas se diseñaron para ser tolerantes a ruido de espaciado.
 - El directorio MPPS incluido en el reto se usa como fuente de verdad para validar médico/centro.
