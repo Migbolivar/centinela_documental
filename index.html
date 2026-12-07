@@ -24,7 +24,7 @@
       </div>
       <div class="hero-card">
         <div class="hero-card-label">Estado del sistema</div>
-        <div class="hero-card-status"><span class="dot"></span>Auditoría completada</div>
+        <div class="hero-card-status"><span class="dot" id="status-dot"></span><span id="status-text">Listo para auditar</span></div>
         <div class="hero-card-time" id="meta-time">—</div>
       </div>
     </div>
@@ -47,6 +47,65 @@
       <div class="stat-card">
         <div class="stat-label">Anomalías detectadas</div>
         <div class="stat-value" id="stat-anomalies">0</div>
+      </div>
+    </section>
+
+    <!-- UPLOAD / SCAN SECTION -->
+    <section class="panel upload-panel">
+      <div class="panel-header">
+        <div>
+          <h2>Escanear documento</h2>
+          <p class="panel-sub">Sube un expediente médico (PDF/PNG) para que la IA lo analice, detecte anomalías y anonimice datos sensibles.</p>
+        </div>
+      </div>
+
+      <div class="upload-layout">
+        <div class="upload-left">
+          <div class="drop-zone" id="drop-zone">
+            <input type="file" id="file-input" accept=".pdf,.png,.jpg,.jpeg" hidden />
+            <div class="drop-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                <polyline points="14 2 14 8 20 8"/>
+                <line x1="12" y1="18" x2="12" y2="12"/>
+                <polyline points="9 15 12 12 15 15"/>
+              </svg>
+            </div>
+            <p class="drop-title">Arrastra y suelta tu documento aquí</p>
+            <p class="drop-sub">o haz clic para seleccionar un archivo PDF/PNG</p>
+            <p class="drop-note">Formatos aceptados: PDF, PNG, JPG</p>
+          </div>
+          <div class="sample-row">
+            <span class="sample-label">O prueba con un caso:</span>
+            <div class="sample-buttons" id="sample-buttons">
+              <button class="sample-btn" data-case="caso_01">caso_01</button>
+              <button class="sample-btn" data-case="caso_02">caso_02</button>
+              <button class="sample-btn" data-case="caso_03">caso_03</button>
+              <button class="sample-btn" data-case="caso_04">caso_04</button>
+              <button class="sample-btn" data-case="caso_05">caso_05</button>
+              <button class="sample-btn" data-case="caso_06">caso_06</button>
+              <button class="sample-btn" data-case="caso_07">caso_07</button>
+              <button class="sample-btn" data-case="caso_08">caso_08</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="upload-right">
+          <div class="scan-console" id="scan-console">
+            <div class="scan-console-header">
+              <span class="scan-console-title">Consola de escaneo IA</span>
+              <span class="scan-console-idle" id="scan-idle">En espera</span>
+            </div>
+            <div class="scan-steps" id="scan-steps">
+              <div class="scan-step" id="step-1"><span class="step-icon">○</span><span class="step-text">Carga del documento</span><span class="step-state" id="step-1-state">Pendiente</span></div>
+              <div class="scan-step" id="step-2"><span class="step-icon">○</span><span class="step-text">Extracción de texto (OCR/PDF)</span><span class="step-state" id="step-2-state">Pendiente</span></div>
+              <div class="scan-step" id="step-3"><span class="step-icon">○</span><span class="step-text">Cruce con directorio MPPS</span><span class="step-state" id="step-3-state">Pendiente</span></div>
+              <div class="scan-step" id="step-4"><span class="step-icon">○</span><span class="step-text">Detección de anomalías (taxonomía)</span><span class="step-state" id="step-4-state">Pendiente</span></div>
+              <div class="scan-step" id="step-5"><span class="step-icon">○</span><span class="step-text">Anonimización de PII</span><span class="step-state" id="step-5-state">Pendiente</span></div>
+            </div>
+            <div class="scan-result" id="scan-result" style="display:none;"></div>
+          </div>
+        </div>
       </div>
     </section>
 

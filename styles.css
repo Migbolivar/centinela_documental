@@ -198,3 +198,91 @@ h1 { font-size: clamp(32px, 5vw, 52px); line-height: 1.1; margin: 0 0 16px; lett
   .stat-value { font-size: 30px; }
   .hero-card { min-width: 0; width: 100%; }
 }
+
+/* Upload / Scan */
+.upload-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: stretch; }
+.drop-zone {
+  border: 1px dashed rgba(96,165,250,0.45);
+  background: rgba(96,165,250,0.04);
+  border-radius: 14px;
+  padding: 36px 24px;
+  text-align: center;
+  cursor: pointer;
+  transition: all .2s ease;
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.drop-zone:hover, .drop-zone.dragover {
+  border-color: var(--accent);
+  background: rgba(94,234,212,0.08);
+  transform: translateY(-1px);
+}
+.drop-icon { color: #93c5fd; margin-bottom: 14px; }
+.drop-title { margin: 0 0 6px; font-size: 17px; font-weight: 600; color: var(--text); }
+.drop-sub { margin: 0 0 10px; color: var(--muted); font-size: 14px; }
+.drop-note { margin: 0; color: #7f93b5; font-size: 12px; }
+.sample-row { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.sample-label { color: var(--muted); font-size: 13px; }
+.sample-buttons { display: flex; flex-wrap: wrap; gap: 8px; }
+.sample-btn {
+  background: rgba(255,255,255,0.04);
+  color: #c7d6ef;
+  border: 1px solid var(--line);
+  padding: 6px 10px;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+.sample-btn:hover { border-color: rgba(96,165,250,0.45); color: #fff; background: rgba(96,165,250,0.1); }
+
+.scan-console {
+  background: #0a1020;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 20px;
+  height: 100%;
+  min-height: 260px;
+  display: flex;
+  flex-direction: column;
+}
+.scan-console-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+.scan-console-title { font-weight: 600; font-size: 14px; color: #dce8fb; }
+.scan-console-idle { font-size: 12px; color: var(--muted); padding: 5px 10px; border-radius: 999px; background: rgba(255,255,255,0.04); }
+.scan-console-idle.busy { color: #93c5fd; background: rgba(96,165,250,0.12); }
+.scan-console-idle.done { color: #6ee7b7; background: rgba(52,211,153,0.12); }
+.scan-steps { display: flex; flex-direction: column; gap: 10px; }
+.scan-step { display: grid; grid-template-columns: 24px 1fr auto; gap: 10px; align-items: center; font-size: 13px; color: #8ea2c6; padding: 8px 0; }
+.scan-step .step-icon { color: #5f7396; font-size: 14px; }
+.scan-step .step-state { font-size: 12px; color: #6f84a8; }
+.scan-step.active { color: #e8eefc; }
+.scan-step.active .step-icon { color: #60a5fa; }
+.scan-step.active .step-state { color: #93c5fd; }
+.scan-step.done { color: #b9d7cd; }
+.scan-step.done .step-icon { color: #34d399; }
+.scan-step.done .step-state { color: #6ee7b7; }
+
+.scan-result { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); }
+.scan-result-inner { padding: 16px; border-radius: 12px; border: 1px solid var(--line); background: rgba(255,255,255,0.03); }
+.scan-result-inner.is-high { border-color: rgba(251,113,133,0.25); background: rgba(251,113,133,0.05); }
+.scan-result-inner.is-low { border-color: rgba(52,211,153,0.25); background: rgba(52,211,153,0.05); }
+.scan-result-top { display: flex; justify-content: space-between; gap: 16px; align-items: flex-start; margin-bottom: 14px; flex-wrap: wrap; }
+.scan-result-label { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin-bottom: 4px; }
+.scan-result-case { font-size: 18px; font-weight: 700; }
+.scan-result-body { display: flex; justify-content: space-between; gap: 16px; align-items: flex-end; flex-wrap: wrap; }
+.scan-result-anoms { font-size: 14px; color: #d7e4f8; }
+.muted { color: var(--muted); }
+
+.dot.pulse { animation: pulse 1s infinite; }
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(96,165,250,0.6); background: #60a5fa; }
+  70% { box-shadow: 0 0 0 8px rgba(96,165,250,0); background: #60a5fa; }
+  100% { box-shadow: 0 0 0 0 rgba(96,165,250,0); background: #60a5fa; }
+}
+
+@media (max-width: 960px) {
+  .upload-layout { grid-template-columns: 1fr; }
+}

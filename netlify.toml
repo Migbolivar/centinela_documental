@@ -2,9 +2,6 @@
   publish = "."
   command = "echo 'Static site - no build step'"
 
-[build.functions]
-  nodejs20 = "src/functions"
-
 [[headers]]
   for = "/*"
   [headers.values]

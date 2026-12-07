@@ -103,10 +103,16 @@ Salida generada:
 Se incluye un dashboard web estático para visualizar los resultados de la auditoría.
 
 ### Archivos
-- `index.html` — interfaz del dashboard
+- `index.html` — interfaz del dashboard + sección de escaneo/subida de documentos
 - `styles.css` — estilos
-- `app.js` — carga y renderiza `outputs/salida.json`
+- `app.js` — carga `outputs/salida.json`, renderiza resultados y ejecuta el flujo de escaneo IA (animación por etapas + detección de anomalías)
 - `netlify.toml` — configuración de publicación en Netlify
+
+### Funcionalidad de escaneo
+- Carga de documentos por **arrastrar y soltar** o selección manual (PDF/PNG/JPG).
+- Botones de prueba rápida para `caso_01`–`caso_08`.
+- Consola visual de escaneo con etapas: carga → extracción OCR/PDF → cruce MPPS → detección por taxonomía → anonimización PII.
+- Resultado inmediato: nivel de riesgo, anomalías detectadas y texto anonimizado en el panel de detalle.
 
 ### Ejecutar localmente
 ```bash
